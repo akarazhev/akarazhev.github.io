@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Andrey Karazhev</title>
-<meta name="description" content="Andrey Karazhev, software engineer and technical leader: data integration, migration and data quality. Fixes and diagnoses published with the code and the data behind them.">
+<title>Andrey Karazhev | Engineering team lead, data platforms</title>
+<meta name="description" content="Andrey Karazhev leads five engineers building a data platform for infrastructure cost allocation and monitoring. Remote contracts in data integration, migration and reconciliation.">
 <link rel="canonical" href="https://akarazhev.github.io/">
 <style>
   :root { color-scheme: light dark; }
@@ -16,57 +16,47 @@
   }
   @media (prefers-color-scheme: dark) { body { color: #e9e9e6; background: #14161a; } }
   h1 { font-size: 1.6rem; margin: 0 0 .4rem; letter-spacing: -.01em; }
-  .role { color: #9b9b96; margin: 0 0 2rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .6rem; }
+  .role { color: #62625d; margin: 0 0 2rem; }
   p { margin: 0 0 1.1rem; }
   a { color: #1f4fd8; text-decoration-thickness: 1px; text-underline-offset: 2px; }
   @media (prefers-color-scheme: dark) { a { color: #7c9cff; } }
   ul { list-style: none; padding: 0; margin: 2rem 0 0; }
   li { margin: 0 0 .5rem; }
-  .muted { color: #9b9b96; }
+  @media (prefers-color-scheme: dark) { .role { color: #b7b7b2; } }
   img { display: block; }
   ul.public { margin: 0 0 1.1rem; }
 </style>
 </head>
 <body>
-
+<main>
   <h1>Andrey Karazhev</h1>
-  <p class="role">Engineering Leader · Software &amp; Data Integration Architect</p>
+  <p class="role">Engineering team lead · Data platforms and integration</p>
 
-  <p>Software engineer and technical leader with 19 years in backend systems,
-  software architecture, data integration, migration and data quality. I lead a
-  team of five engineers. I work in Java, Python, SQL and Go. Most of my work sits
-  where systems exchange data: integrations, migrations, distributed systems, and
-  the reconciliation that shows whether the numbers on both sides still match.</p>
+  <p>Five engineers report to me. I designed our data platform and lead its integrations and migrations. We use infrastructure usage and performance data to allocate costs and spot problems early.</p>
+  <p>I plan the team's work and coach the engineers. One of them now sets their own priorities and delegates work to teammates. I've also mentored about six people using training programs I wrote. More than 60 others worked through them on their own.</p>
 
-  <p>The failures I write about are quiet: duplicates, gaps, stale values, order
-  and reprocessing. They leave no errors in the log and show up weeks later as a
-  wrong number. Where those numbers feed invoices, settlements or stock, they
-  become money: charged twice, never invoiced or never counted.</p>
+  <h2>Contract work</h2>
+  <p>From 2011 to 2012 I worked remotely as an independent contractor for Iskratel R&amp;D and RC IKT in Slovenia. I developed network management software for Iskratel's SI3000 telecom platform and tested it on the client's equipment.</p>
+  <p>I take on remote data projects directly and as a subcontractor to agencies and systems integrators. If records went missing in a migration or your books disagree with a payment provider, email me at <a href="mailto:hello@minihub.app">hello@minihub.app</a>. A single example is enough to start.</p>
 
-  <p>In public:</p>
+  <h2>Selected work</h2>
   <ul class="public">
-    <li>a <a href="https://reconciliation.minihub.app">reconciliation demo</a> with planted discrepancies, and write-ups about <a href="https://dev.to/akarazhev/why-stripe-payouts-dont-match-your-books-3aoa">one month</a> and <a href="https://dev.to/akarazhev/stripe-reconciliation-carrying-september-into-october-2743">what carries into the next</a>;</li>
-    <li>in NautilusTrader, OKX history requests that now say whether the exchange returned the whole window, so a data catalog stores only complete ones (<a href="https://github.com/nautechsystems/nautilus_trader/pull/5501">#5501</a>), and the guide section that documents it (<a href="https://github.com/nautechsystems/nautilus_trader/pull/5533">#5533</a>), both merged;</li>
-    <li>two fixes to NATS server, both merged: <a href="https://github.com/nats-io/nats-server/pull/8671">#8671</a> the day I opened it, and <a href="https://github.com/nats-io/nats-server/pull/8691">#8691</a>;</li>
-    <li>a fix to Apache Airflow's Snowflake hook, which lost its transaction when session parameters were set, merged the day I opened it (<a href="https://github.com/apache/airflow/pull/75425">apache/airflow#75425</a>);</li>
-    <li>a numaflow diagnosis that ended in a docs fix (<a href="https://github.com/numaproj/numaflow/pull/3660">#3660</a>);</li>
-    <li>in Odoo's OCA, a fix for queued jobs (<a href="https://github.com/OCA/queue/pull/998">OCA/queue#998</a>) and a check of the PDF invoice import, which silently dropped some amounts (<a href="https://github.com/OCA/edi/issues/1423#issuecomment-5995142801">OCA/edi#1423</a>);</li>
-    <li>a fix to factur-x, merged within about an hour (<a href="https://github.com/akretion/factur-x/pull/96">akretion/factur-x#96</a>);</li>
-    <li>in ERPNext, a check that let an asset be submitted at any value, with the fix on a branch (<a href="https://github.com/frappe/erpnext/issues/62390">frappe/erpnext#62390</a>).</li>
+    <li>In my <a href="https://reconciliation.minihub.app/stripe/">Stripe reconciliation demo</a>, a fictional shop closes September with €3,496.99 more in its ledger than in the bank. One payout (€3,347.78) is still in transit. I published the checks for <a href="https://dev.to/akarazhev/why-stripe-payouts-dont-match-your-books-3aoa">September</a> and tracked the same payout <a href="https://dev.to/akarazhev/stripe-reconciliation-carrying-september-into-october-2743">into October</a>.</li>
+    <li>My <a href="https://reconciliation.minihub.app/migration/">billing migration demo</a> shows how I traced seven missing payments to batch boundaries and found 40 invoice amounts cut short during import.</li>
+    <li>In NautilusTrader I changed how the Interactive Brokers adapter handles a failed historical data request. It now <a href="https://github.com/nautechsystems/nautilus_trader/pull/5723">returns the rows it already fetched</a> along with the failure.</li>
+    <li>In Apache Airflow I fixed a case where setting Snowflake session parameters <a href="https://github.com/apache/airflow/pull/75425">lost the transaction</a>. In NATS Server I fixed <a href="https://github.com/nats-io/nats-server/pull/8671">MQTT message delivery after a configuration reload</a> and <a href="https://github.com/nats-io/nats-server/pull/8691">error reporting for stalled JetStream restores</a>. I also corrected the <a href="https://github.com/numaproj/numaflow/pull/3660">Numaflow accumulator documentation</a>.</li>
+    <li>In Odoo I reproduced <a href="https://github.com/OCA/edi/issues/1423#issuecomment-5995142801">missing amounts in imported PDF invoices</a> and fixed <a href="https://github.com/OCA/queue/pull/998">lost method names in queued jobs</a>. Other invoice and accounting work includes a <a href="https://github.com/akretion/factur-x/pull/96">factur-x parsing fix</a> and an <a href="https://github.com/frappe/erpnext/issues/62390">ERPNext asset valuation check</a>.</li>
+    <li>In Dolibarr I checked whether <a href="https://github.com/Dolibarr/dolibarr/pull/43954#discussion_r4812851584">older events still appeared on a bill of materials</a> after an upgrade. I wrote up <a href="https://www.linkedin.com/pulse/extra-record-id-create-before-signing-off-erp-andrey-karazhev-1e7pf">the acceptance test</a> for project leads.</li>
   </ul>
 
   <p><a href="https://github.com/OCA/queue/pull/998"><img src="oca-contributor.png" alt="OCA Contributor" width="120" height="59"></a></p>
 
-  <p>Earlier, as an independent contractor, I worked directly for telecom companies
-  in Slovenia, Iskratel and RC IKT, remotely, with acceptance testing on the
-  client's own equipment.</p>
-
   <ul>
-    <li><a href="https://minihub.app">minihub.app</a> <span class="muted">— published work</span></li>
-    <li><a href="https://github.com/akarazhev">github.com/akarazhev</a> <span class="muted">— code, surveys and diagnoses</span></li>
-    <li><a href="https://www.linkedin.com/in/akarazhev">linkedin.com/in/akarazhev</a> <span class="muted">— experience</span></li>
-    <li><a href="mailto:hello@minihub.app">hello@minihub.app</a></li>
+    <li><a href="https://minihub.app/">Project examples on MiniHub</a></li>
+    <li><a href="https://github.com/akarazhev">Code, research and contributions on GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/akarazhev">Work history on LinkedIn</a></li>
   </ul>
-
+</main>
 </body>
 </html>
